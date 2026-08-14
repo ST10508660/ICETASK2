@@ -26,10 +26,12 @@ public class ICETASK2 {
             }
         }
         System.out.println("");
-         System.out.println("JAN     FEB     MAR");
-        
-        int joeSales=(sales[0][0]+sales[1][0]+sales[2][0]);
-            int janeSales=(sales[0][1]+sales[1][1]+sales[2][1]);
+         System.out.println(" ".repeat(12)+"JAN     FEB     MAR");
+         System.out.println("--".repeat(20));
+         System.out.println("Joe Bloggs  R"+sales[0][0]+"     R"+sales[0][1]+"     R"+sales[0][2]);
+         System.out.println("Jane Doe    R"+sales[1][2]+"     R"+sales[1][2]+"     R"+sales[1][2]);
+        int joeSales=(sales[0][0]+sales[0][1]+sales[0][2]);
+            int janeSales=(sales[1][0]+sales[1][1]+sales[1][2800]);
             System.out.println();
             System.out.println("Total property sales for Joe Bloggs: R"+joeSales);
             System.out.println("Total property sales for Jane Doe: R"+janeSales);
