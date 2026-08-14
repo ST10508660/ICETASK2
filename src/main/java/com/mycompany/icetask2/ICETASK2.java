@@ -26,5 +26,28 @@ public class ICETASK2 {
             }
         }
         System.out.println("");
+         System.out.println("*".repeat(10)+"Student Marks"+"*".repeat(10));
+        for (int row = 0; row < sales.length; row++) {
+            System.out.println("Student: "+(row+1));
+            for (int column = 0; column < sales[row].length; column++) {
+                System.out.print(" mark: "+(column+1)+" : "+sales[row][column] +" ");   
+            }
+        }
+        
+        int joeSales=(sales[0][0]+sales[1][0]+sales[2][0]);
+            int janeSales=(sales[0][1]+sales[1][1]+sales[2][1]);
+            System.out.println();
+            System.out.println("Total property sales for Joe Bloggs: R"+joeSales);
+            System.out.println("Total property sales for Jane Doe: R"+janeSales);
+            System.out.println("\nSales Commission for Joe Bloggs: R"+(joeSales/100*2));
+            System.out.println("Sales Commission for Jane Doe: R"+(janeSales/100*2));
+            if (janeSales>joeSales)
+            {
+                System.out.println("Top performing agent: Jane Doe");
+            } 
+            else
+            {
+                System.out.println("Top performing agent: Joe Bloggs");  
+            }
     }
 }
